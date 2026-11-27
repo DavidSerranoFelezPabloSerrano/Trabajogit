@@ -1,18 +1,19 @@
+// Importa la clase ArrayList para poder crear listas dinámicas
 import java.util.ArrayList;
+
+// Clase principal encargada de gestionar una lista de tareas
 public class GestorTareas {
 
+    // Lista privada que almacena las tareas como cadenas de texto
     private ArrayList<String> tareas = new ArrayList<>();
 
-    // METODO 1
+    // METODO 1: Agrega una nueva tarea a la lista y muestra un mensaje de confirmación
     public void agregarTarea(String tarea) {
+        // Añade el texto de la tarea al final de la lista
         tareas.add(tarea);
+
+        // Imprime en consola la confirmación con el nombre de la tarea
         System.out.println("Tarea añadida: " + tarea);
-    }
-
-
-    // METODO AUXILIAR - NO DOCUMENTAR
-    public void vaciarTareas() {
-        tareas.clear();
     }
 
 
