@@ -35,8 +35,10 @@ public class GestorTareas {
 
 
     // METODO 4 
+    // Declara un Booleano
     public boolean estaVacia() {
-        return tareas.isEmpty();
+    //  Llama al método isEmpty y devuelve true, si esta vacia, or false si tiene contenido
+    return tareas.isEmpty();
     }
 
 
