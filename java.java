@@ -54,6 +54,7 @@ public class GestorTareas {
 
 
     // METODO 6
+    // Devuelve la cantidad total de elementos en la lista
     public int contarTareas() {
         return tareas.size();
     }
