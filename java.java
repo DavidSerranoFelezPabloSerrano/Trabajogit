@@ -42,12 +42,16 @@ public class GestorTareas {
     }
 
 
-    // METODO 5
+    // METODO 5: Elimina una tarea de la lista según su número de posición (índice)
     public void eliminarTarea(int posicion) {
+        // Verifica que la posición esté dentro de los límites válidos de la lista
         if (posicion >= 0 && posicion < tareas.size()) {
+            // Elimina la tarea ubicada en esa posición
             tareas.remove(posicion);
+            // Muestra un mensaje confirmando la eliminación
             System.out.println("Tarea eliminada.");
         } else {
+            // Muestra un aviso si el número está fuera de rango (negativo o mayor al total)
             System.out.println("Posición no válida.");
         }
     }
