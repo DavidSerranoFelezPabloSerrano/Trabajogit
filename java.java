@@ -29,8 +29,9 @@ public class GestorTareas {
     }
 
 
-    // METODO 3
+    // METODO 3: Comprueba si una tarea específica ya existe dentro de la lista
     public boolean buscarTarea(String tarea) {
+        // Devuelve 'true' si la lista contiene la tarea exacta, o 'false' si no está
         return tareas.contains(tarea);
     }
 
