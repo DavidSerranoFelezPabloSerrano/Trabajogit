@@ -16,7 +16,7 @@ public class GestorTareas {
     }
 
 
-    // METODO 2 
+    // METODO 2 Comprueba si la lista de tareas está vacia o rellena, e imprime su contenido en pantalla
     public void mostrarTareas() {
         if (tareas.isEmpty()) {
             System.out.println("No hay tareas pendientes.");
