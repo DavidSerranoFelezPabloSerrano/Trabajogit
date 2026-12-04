@@ -1,18 +1,19 @@
+// Importa la clase ArrayList para poder crear listas dinámicas
 import java.util.ArrayList;
+
+// Clase principal encargada de gestionar una lista de tareas
 public class GestorTareas {
 
+    // Lista privada que almacena las tareas como cadenas de texto
     private ArrayList<String> tareas = new ArrayList<>();
 
-    // METODO 1
+    // METODO 1: Agrega una nueva tarea a la lista y muestra un mensaje de confirmación
     public void agregarTarea(String tarea) {
+        // Añade el texto de la tarea al final de la lista
         tareas.add(tarea);
+
+        // Imprime en consola la confirmación con el nombre de la tarea
         System.out.println("Tarea añadida: " + tarea);
-    }
-
-
-    // METODO AUXILIAR - NO DOCUMENTAR
-    public void vaciarTareas() {
-        tareas.clear();
     }
 
 
@@ -28,8 +29,9 @@ public class GestorTareas {
     }
 
 
-    // METODO 3
+    // METODO 3: Comprueba si una tarea específica ya existe dentro de la lista
     public boolean buscarTarea(String tarea) {
+        // Devuelve 'true' si la lista contiene la tarea exacta, o 'false' si no está
         return tareas.contains(tarea);
     }
 
@@ -40,12 +42,16 @@ public class GestorTareas {
     }
 
 
-    // METODO 5
+    // METODO 5: Elimina una tarea de la lista según su número de posición (índice)
     public void eliminarTarea(int posicion) {
+        // Verifica que la posición esté dentro de los límites válidos de la lista
         if (posicion >= 0 && posicion < tareas.size()) {
+            // Elimina la tarea ubicada en esa posición
             tareas.remove(posicion);
+            // Muestra un mensaje confirmando la eliminación
             System.out.println("Tarea eliminada.");
         } else {
+            // Muestra un aviso si el número está fuera de rango (negativo o mayor al total)
             System.out.println("Posición no válida.");
         }
     }
